@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TURKAR Oto Tamir ve Bakım Servisi</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ÜST BİLGİ -->
+<div class="topbar">
+  <span>📞 0533 394 72 13</span>
+  <span>📍 Tatvan / Bitlis</span>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">TURKAR OTO</div>
+  <nav>
+    <a href="#">Ana Sayfa</a>
+    <a href="#services">Hizmetlerimiz</a>
+    <a href="#gallery">Görseller</a>
+    <a href="#videos">Videolar</a>
+    <a href="#about">Hakkımızda</a>
+    <a href="#blog">Faydalı Bilgiler</a>
+    <a href="#contact">İletişim</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Güvenilir Oto Tamir ve Bakım Servisi</h1>
+    <p>Uzman kadro • Modern ekipman • Garantili hizmet</p>
+  </div>
+</section>
+
+<!-- ANA SAYFA İÇERİK - SEKTÖR VE KALİTE -->
+<section class="main-content">
+  <div class="content-block">
+    <h2>Neler Yapıyoruz?</h2>
+    <p>
+      TURKAR OTO olarak, araçlarınızın her türlü bakım ve tamir ihtiyacını karşılıyoruz. 
+      Motor bakımından elektrik sistemlerine, fren sistemlerinden klima bakımına kadar 
+      geniş bir yelpazede profesyonel hizmet sunuyoruz. Deneyimli ekibimiz ve modern 
+      ekipmanlarımızla aracınızı en iyi şekilde koruyor ve performansını artırıyoruz.
+    </p>
+  </div>
+
+  <div class="content-block">
+    <h2>Sektördeki Yerimiz</h2>
+    <p>
+      Oto tamir ve bakım sektöründe yılların verdiği deneyimle, Bitlis Tatvan bölgesinde 
+      güvenilir bir hizmet noktası olarak müşterilerimize hizmet veriyoruz. Sektörün 
+      gerektirdiği tüm teknik bilgi ve donanıma sahip olan ekibimiz, sürekli gelişen 
+      otomotiv teknolojilerini takip ederek en güncel çözümleri sunmaktadır. Elektrik 
+      sistemlerinden mekanik arızalara kadar her konuda uzman kadromuzla yanınızdayız.
+    </p>
+  </div>
+
+  <div class="content-block">
+    <h2>Neden TURKAR OTO?</h2>
+    <p>
+      Dükkanımız, kaliteli hizmet anlayışı ve müşteri memnuniyeti odaklı çalışma prensibiyle 
+      öne çıkmaktadır. Her işlemi titizlikle yapıyor, kullandığımız yedek parçaların kalitesine 
+      özen gösteriyoruz. Modern teşhis cihazlarımız sayesinde sorunları hızlıca tespit ediyor, 
+      ekonomik ve güvenilir çözümler üretiyoruz. Aracınızı bize teslim ettiğinizde, en iyi 
+      bakımı alacağından emin olabilirsiniz. Uzman ekibimiz, geniş deneyimimiz ve kaliteli 
+      hizmet anlayışımızla TURKAR OTO, bölgenin tercih edilen oto tamir ve bakım servisidir.
+    </p>
+  </div>
+</section>
+
+<!-- HİZMETLER - TIKLANABİLİR KATEGORİLER -->
+<section id="services" class="services">
+  <h2>Hizmetlerimiz</h2>
+  <p class="section-intro">Kategorilere tıklayarak detaylı bilgi alabilirsiniz.</p>
+  
+  <div class="service-categories">
+    <div class="service-category" onclick="toggleCategory('checkup')">
+      <h3>Check-up</h3>
+      <div class="category-details" id="checkup-details">
+        <p>Aracınızın genel durumunu kontrol ediyor, olası sorunları erken tespit ediyoruz. 
+        Motor, fren, süspansiyon ve elektrik sistemlerinin kapsamlı kontrolünü yapıyoruz.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('debriyaj')">
+      <h3>Debriyaj Değişimi</h3>
+      <div class="category-details" id="debriyaj-details">
+        <p>Debriyaj sisteminizin bakımı ve değişimi konusunda uzman hizmet. 
+        Debriyaj balatası, bilya ve disk değişimlerini kaliteli parçalarla gerçekleştiriyoruz.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('filtre')">
+      <h3>Filtre Değişimi</h3>
+      <div class="category-details" id="filtre-details">
+        <p>Hava filtresi, yakıt filtresi, polen filtresi ve yağ filtresi değişimleri. 
+        Düzenli filtre bakımı motorunuzun ömrünü uzatır.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('fren')">
+      <h3>Fren ve Amortisörler</h3>
+      <div class="category-details" id="fren-details">
+        <p>Fren balata, fren diski, fren hidroliği değişimi ve amortisör bakımı. 
+        Güvenliğiniz için fren sisteminizi düzenli kontrol ediyoruz.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('periyodik')">
+      <h3>Periyodik Bakım</h3>
+      <div class="category-details" id="periyodik-details">
+        <p>Üretici önerilerine uygun periyodik bakımlar. Motor yağı, filtreler, 
+        sıvı kontrolleri ve genel sistem kontrolü.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('silecek')">
+      <h3>Silecek Değişimi</h3>
+      <div class="category-details" id="silecek-details">
+        <p>Ön ve arka cam silecek lastiklerinin değişimi. Görüş kalitesi için 
+        düzenli silecek bakımı önemlidir.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('suspansiyon')">
+      <h3>Süspansiyon</h3>
+      <div class="category-details" id="suspansiyon-details">
+        <p>Süspansiyon sistemi bakımı ve onarımı. Amortisör, yay ve bağlantı 
+        elemanlarının kontrolü ve değişimi.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('triger')">
+      <h3>Triger Seti Değişimi</h3>
+      <div class="category-details" id="triger-details">
+        <p>Triger kayışı ve gergi rulmanı değişimi. Motorunuzun zamanlamasını 
+        korumak için düzenli triger bakımı şarttır.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('vkayisi')">
+      <h3>V Kayışı Değişimi</h3>
+      <div class="category-details" id="vkayisi-details">
+        <p>Alternatör, klima kompresörü ve su pompası V kayışı değişimi. 
+        Motor aksesuarlarının düzgün çalışması için önemlidir.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('antifriz')">
+      <h3>Antifriz Değişimi</h3>
+      <div class="category-details" id="antifriz-details">
+        <p>Soğutma sistemi bakımı ve antifriz değişimi. Motorunuzun aşırı 
+        ısınmasını önlemek için düzenli kontrol gereklidir.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('frenhidrolik')">
+      <h3>Fren Hidrolik Değişimi</h3>
+      <div class="category-details" id="frenhidrolik-details">
+        <p>Fren hidrolik sıvısı değişimi ve fren sisteminin temizlenmesi. 
+        Güvenli frenleme için düzenli bakım şarttır.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('motoryagi')">
+      <h3>Motor Yağı Değişimi</h3>
+      <div class="category-details" id="motoryagi-details">
+        <p>Motor yağı ve yağ filtresi değişimi. Motorunuzun ömrünü uzatmak 
+        için düzenli yağ değişimi kritik öneme sahiptir.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('aku')">
+      <h3>Akü Kontrolü ve Değişimi</h3>
+      <div class="category-details" id="aku-details">
+        <p>Akü voltaj kontrolü, şarj durumu testi ve gerekirse akü değişimi. 
+        Elektrik sisteminizin düzgün çalışması için önemlidir.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('elektrik')">
+      <h3>Oto Elektrik</h3>
+      <div class="category-details" id="elektrik-details">
+        <p>Elektrik arızalarının tespiti ve onarımı. Alternatör, marş motoru, 
+        sigorta kutusu, kablolama ve tüm elektrik sistemleri bakımı.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('klima')">
+      <h3>Klima Bakım ve Kontrol</h3>
+      <div class="category-details" id="klima-details">
+        <p>Klima gazı doldurma, klima filtresi değişimi ve klima sisteminin 
+        genel bakımı. Serin ve temiz hava için düzenli kontrol.</p>
+      </div>
+    </div>
+
+    <div class="service-category" onclick="toggleCategory('partikul')">
+      <h3>Partikül Temizliği</h3>
+      <div class="category-details" id="partikul-details">
+        <p>Dizel araçlarda partikül filtresi (DPF) temizliği ve bakımı. 
+        Emisyon değerlerini düşürmek ve motor performansını korumak için önemlidir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GÖRSELLER -->
+<section id="gallery" class="gallery">
+  <h2>Görseller</h2>
+  <p class="section-intro">Atölyemizden ve yaptığımız işlerden kareler</p>
+  
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="./images/WhatsApp Image 2026-01-24 at ö15.22.41.jpeg" alt="TURKAR OTO" onclick="openModal('./images/WhatsApp Image 2026-01-24 at ö15.22.41.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/2.jpeg" alt="Atölye Görünümü" onclick="openModal('./images/2.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/3.jpeg" alt="Araç Bakımı" onclick="openModal('./images/3.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/4.jpeg" alt="Servis İşlemleri" onclick="openModal('./images/4.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/5.jpeg" alt="Atölye İçi" onclick="openModal('./images/5.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/6.jpeg" alt="Araç Tamiri" onclick="openModal('./images/6.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/7.jpeg" alt="TURKAR OTO Hizmetleri" onclick="openModal('./images/7.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/8.jpeg" alt="Atölye Çalışmaları" onclick="openModal('./images/8.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/9.jpeg" alt="Servis Hizmetleri" onclick="openModal('./images/9.jpeg')">
+    </div>
+    <div class="gallery-item">
+      <img src="./images/10.jpeg" alt="TURKAR OTO" onclick="openModal('./images/10.jpeg')">
+    </div>
+  </div>
+</section>
+
+<!-- MODAL FOR GALLERY -->
+<div id="imageModal" class="modal" onclick="closeModal()">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImage">
+</div>
+
+<!-- VİDEOLAR -->
+<section id="videos" class="videos">
+  <h2>Videolar</h2>
+  <p class="section-intro">Dükkanımız ve hizmetlerimiz hakkında tanıtım videoları</p>
+  
+  <div class="video-grid">
+    <div class="video-item">
+      <h3>Tanıtım Videosu 1</h3>
+      <video controls preload="metadata" width="100%" height="auto">
+        <source src="./videos/VİDEO1.mp4" type="video/mp4">
+        Tarayıcınız video oynatmayı desteklemiyor.
+      </video>
+    </div>
+    
+    <div class="video-item">
+      <h3>Tanıtım Videosu 2</h3>
+      <video controls preload="metadata" width="100%" height="auto">
+        <source src="./videos/VİDEO2.mp4" type="video/mp4">
+        Tarayıcınız video oynatmayı desteklemiyor.
+      </video>
+    </div>
+    
+    <div class="video-item">
+      <h3>Tanıtım Videosu 3</h3>
+      <video controls preload="metadata" width="100%" height="auto">
+        <source src="./videos/VİDEO3.mp4" type="video/mp4">
+        Tarayıcınız video oynatmayı desteklemiyor.
+      </video>
+    </div>
+    
+    <div class="video-item">
+      <h3>Tanıtım Videosu 4</h3>
+      <video controls preload="metadata" width="100%" height="auto">
+        <source src="./videos/VİDEO4.mp4" type="video/mp4">
+        Tarayıcınız video oynatmayı desteklemiyor.
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- HAKKIMIZDA -->
+<section id="about" class="about">
+  <h2>Hakkımızda</h2>
+  <p>
+    TURKAR OTO, araçlarınızı son teknoloji bilgisayar sistemi ile tarar ve teşhis koyar.
+    Sizin için hızlı, güvenli ve ekonomik çözümler üretir. Bitlis Tatvan bölgesinde 
+    güvenilir ve kaliteli oto tamir hizmeti sunmaktayız.
+  </p>
+</section>
+
+<!-- FAYDALI BİLGİLER -->
+<section id="blog" class="blog">
+  <h2>Faydalı Bilgiler</h2>
+
+  <article>
+    <h3>Araba Motoru Bakım İpuçları</h3>
+    <p>Motor arabanızın kalbidir. Performansı korumak için düzenli bakım şarttır.</p>
+  </article>
+
+  <article>
+    <h3>Uyarı Işıkları Ne Anlama Gelir?</h3>
+    <p>Gösterge panelindeki ikaz ışıkları aracınızın dili gibidir.</p>
+  </article>
+</section>
+
+<!-- İLETİŞİM -->
+<section id="contact" class="contact">
+  <h2>İletişim</h2>
+  <p>📞 0533 394 72 13</p>
+  <p>📍 Tatvan / Bitlis</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 TURKAR OTO | Tüm Hakları Saklıdır
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
